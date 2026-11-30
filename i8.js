@@ -34,3 +34,27 @@ window.addEventListener('resize',function(){if(m.classList.contains('open'))plac
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
+
+;(function(){
+/* WhatsApp quote button on product pages */
+function go(){
+var p=location.pathname.replace(/^\/ar\//,'/').replace(/\.html$/,'').replace(/^\//,'');
+var skip={'':1,'index':1,'faq':1,'contact':1,'equipment':1,'equipment-offer':1,'crop-calendar':1};
+if(skip[p])return;
+var ar=document.documentElement.lang==='ar';
+var hd=document.querySelector('.pagehead .wrap');
+var h1=document.querySelector('.pagehead h1 '+(ar?'x-ar':'x-en'))||document.querySelector('.pagehead h1');
+if(!hd||!h1||!(document.getElementById('rfq')||p==='crops'||p==='fabrics'))return;
+if(document.getElementById('wq'))return;
+var name=h1.textContent.replace(/\s+/g,' ').trim();
+var url=location.origin+location.pathname;
+var msg=ar?('السلام عليكم آفاق الدولية، أرغب في الحصول على عرض سعر لـ: '+name+'\nالصفحة: '+url):('Hello AFAQ International, I would like a quote for: '+name+'\nPage: '+url);
+var a=document.createElement('a');a.id='wq';a.className='btn wa';a.target='_blank';a.rel='noopener';
+a.href='https://wa.me/201050037420?text='+encodeURIComponent(msg);
+a.style.cssText='margin-top:22px';
+a.innerHTML='<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.84 9.84 0 0 0 12.04 2zm0 1.67c2.2 0 4.26.86 5.82 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23-1.48 0-2.93-.39-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24zM8.53 7.33c-.16 0-.43.06-.66.31-.22.25-.87.85-.87 2.07 0 1.22.89 2.39 1 2.56.14.17 1.76 2.67 4.25 3.73.59.27 1.05.42 1.41.53.59.19 1.13.16 1.56.1.48-.07 1.46-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.07-.1-.23-.17-.48-.29-.25-.14-1.47-.72-1.7-.8-.22-.08-.39-.12-.56.12-.17.25-.64.8-.78.96-.14.17-.29.19-.53.07-.26-.13-1.06-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.12-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43-.14 0-.3-.01-.47-.01z"/></svg><span></span>';
+a.lastChild.textContent=ar?'اطلب عرض سعر على واتساب':'Request a quote on WhatsApp';
+var w=document.createElement('div');w.appendChild(a);hd.appendChild(w);
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
+})();
