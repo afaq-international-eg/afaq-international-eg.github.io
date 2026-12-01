@@ -1,9 +1,10 @@
 # AFAQ International
 
-> AFAQ International (آفاق الدولية) is an Egyptian trading company based in Alexandria, Egypt, opposite Gate 14 of Alexandria Port. It exports Egyptian agricultural crops, imports fabrics from China for wholesale buyers, and imports industrial equipment.
+> AFAQ International (آفاق الدولية) is an Egyptian trading company based in Alexandria, Egypt, opposite Gate 14 of Alexandria Port. It exports Egyptian agricultural crops, supplies IQF frozen vegetables and fruits in bulk, imports fabrics from China for wholesale buyers, and imports industrial equipment.
 
 ## Business lines
 - Export of Egyptian crops: citrus (oranges, mandarins, Benzahir lemon, Adalia lemon), potatoes, onions, garlic, grapes, pomegranates, strawberries. Availability follows the growing seasons.
+- Frozen vegetables and fruits: IQF frozen vegetables and fruits, supplied in bulk.
 - Import of fabrics of all kinds from China to Egypt, for wholesale buyers.
 - Industrial equipment: valves, pipes, pumps, electric motors, and PTFE (Teflon) lined valves for the chemical industry.
 
@@ -21,6 +22,7 @@ Send the products, quantities and destination port to info@afaq-egypt.com or by 
 ## Pages
 - [Home](https://afaq-egypt.com/)
 - [Crops export](https://afaq-egypt.com/crops.html)
+- [Frozen vegetables and fruits](https://afaq-egypt.com/frozen.html)
 - [Fabrics import](https://afaq-egypt.com/fabrics.html)
 - [Industrial equipment](https://afaq-egypt.com/equipment.html)
 - [Electric motors](https://afaq-egypt.com/motors.html)
