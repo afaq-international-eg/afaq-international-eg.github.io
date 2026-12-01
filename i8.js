@@ -132,3 +132,7 @@ ready(function(){
   out.forEach(function(el){io.observe(el)});
 });
 })();
+
+
+;(function(){var P=location.pathname.replace(/^\/ar\//,"/").replace(/\.html$/,"").replace(/^\//,"")||"index";var K=null;if(P=="crops"||P=="crop-calendar"||/^crop-/.test(P))K="crops";else if(P=="fabrics")K="fabrics";else if(P=="index"||P=="frozen"||P=="contact"||P=="faq")K=null;else K="equipment";if(!K)return;function go(){var h=document.querySelector(".pagehead:not(.hb)");if(!h)return;var u="/hero-"+K+".jpg",i=new Image();i.onload=function(){var s=document.createElement("style");s.textContent=".pagehead.hb2{background:linear-gradient(rgba(10,28,55,.74),rgba(10,28,55,.62)),url("+u+") center/cover no-repeat;padding:74px 0 66px}.pagehead.hb2 h1{text-shadow:0 2px 10px rgba(0,0,0,.35)}.pagehead.hb2 p{color:#eef3f9}@media(max-width:700px){.pagehead.hb2{padding:44px 0 38px}}";document.head.appendChild(s);h.classList.add("hb2")};i.src=u}if(document.readyState=="loading")document.addEventListener("DOMContentLoaded",go);else go()})();
+
