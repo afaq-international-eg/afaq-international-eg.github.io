@@ -251,3 +251,18 @@
   function mount(){ D.body.appendChild(root); }
   if (D.body) mount(); else D.addEventListener('DOMContentLoaded', mount);
 })();
+
+;/* AFAQ: export quote page in the main navigation */
+(function(){try{
+  var nav=document.querySelector('header nav'); if(!nav)return;
+  if(nav.querySelector('a[href$="quote.html"]'))return;
+  var contact=nav.querySelector('a[href$="contact.html"]'); if(!contact)return;
+  var ar=/^\/ar\//.test(location.pathname)||(document.documentElement.lang||'').indexOf('ar')===0;
+  var a=document.createElement('a');
+  a.href=ar?'/ar/quote.html':'/quote.html';
+  a.textContent=ar?'\u0639\u0631\u0636 \u0633\u0639\u0631':'Quote';
+  contact.parentNode.insertBefore(a,contact);
+  var st=document.createElement('style');
+  st.textContent='header nav a{padding:8px 9px}';
+  document.head.appendChild(st);
+}catch(e){}})();
