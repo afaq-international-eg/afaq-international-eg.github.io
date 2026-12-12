@@ -22,6 +22,7 @@ Send the products, quantities and destination port to info@afaq-egypt.com or by 
 ## Pages
 - [Home](https://afaq-egypt.com/)
 - [Crops export](https://afaq-egypt.com/crops.html)
+- [Markets and ports](https://afaq-egypt.com/markets.html) — transit times, export documents, FOB/CFR/CIF
 - [Frozen vegetables and fruits](https://afaq-egypt.com/frozen.html)
 - [Fabrics import](https://afaq-egypt.com/fabrics.html)
 - [Industrial equipment](https://afaq-egypt.com/equipment.html)
