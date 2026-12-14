@@ -248,5 +248,14 @@ html[dir=ltr] .field select{background-position:calc(100% - 8px) calc(50% + 2px)
 .card-body{padding:22px 24px 26px}
 .map-box{background:#FBF7EE;border-color:#EDE6D6}
 
-.market-list .flag{width:26px;height:18px;border-radius:3px;box-shadow:0 0 0 1px rgba(16,32,58,.14);display:inline-block;flex:0 0 auto;margin-inline-end:12px;object-fit:cover;overflow:hidden;vertical-align:middle}
-.market-list img.flag{object-fit:cover}
+.why{background:#FFFFFF}
+.pack{background:#FFFFFF}
+.pack-card{background:#FFFFFF;border:1px solid #E6EBF2;box-shadow:0 6px 18px rgba(13,37,71,.05)}
+.pack-card-wrap{padding-block:56px}
+:root{--cream:#FFFFFF;--card:#FFFFFF}
+body{background:#FFFFFF}
+.card{background:#FFFFFF;border-color:#E6EBF2;box-shadow:0 6px 18px rgba(13,37,71,.05)}
+.card-media{background:#FFFFFF}
+.map-box{background:#FFFFFF;border-color:#E6EBF2}
+.market-list .flag{height:18px;width:auto;border-radius:3px;box-shadow:0 0 0 1px rgba(16,32,58,.14);display:inline-block;flex:0 0 auto;margin-inline-end:12px;object-fit:contain;vertical-align:middle}
+.market-list img.flag{height:18px;width:auto;object-fit:contain}
