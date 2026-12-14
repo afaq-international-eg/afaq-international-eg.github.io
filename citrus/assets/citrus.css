@@ -248,6 +248,8 @@ html[dir=ltr] .field select{background-position:calc(100% - 8px) calc(50% + 2px)
 .card-body{padding:22px 24px 26px}
 .map-box{background:#FBF7EE;border-color:#EDE6D6}
 
+.pack-inner{padding:0 40px}
+.pack-media{border-radius:18px}
 .why{background:#FFFFFF}
 .pack{background:#FFFFFF}
 .pack-card{background:#FFFFFF;border:1px solid #E6EBF2;box-shadow:0 6px 18px rgba(13,37,71,.05)}
